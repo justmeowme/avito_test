@@ -1,0 +1,7 @@
+data/
+.venv/
+submissions/*.csv
+__pycache__/
+.ipynb_checkpoints/
+.duck_tmp/
+.DS_Store
